@@ -1,0 +1,49 @@
+# 🎆 Fireworks Night
+
+Uma experiência interativa de **Ano Novo**, com **contagem regressiva em tempo real** e **fogos de artifício realistas**, desenvolvida com **JavaScript puro** e **HTML Canvas**.
+
+O projeto simula uma celebração visual profissional, focando em animações suaves, física básica e design responsivo.
+
+---
+
+## 🚀 Demonstração
+👉 (Adicione aqui o link do GitHub Pages quando publicar)
+
+---
+
+## ✨ Funcionalidades
+
+- ⏳ Contagem regressiva automática para o Ano Novo
+- 🎇 Fogos de artifício realistas com subida e explosão
+- 📚 Cores dinâmicas e efeitos de trilha luminosa
+- 🌍 Layout totalmente responsivo (desktop e mobile)
+- ⚡ Alta performance usando `requestAnimationFrame`
+
+---
+
+## 🛠️ Tecnologias Utilizadas
+
+- **HTML5**
+- **CSS3**
+- **JavaScript (ES6+)**
+- **Canvas API**
+
+---
+
+## 📚 Conceitos Aplicados
+
+- Manipulação de datas com JavaScript
+- Animações com Canvas
+- Física básica (gravidade e velocidade)
+- Programação orientada a objetos (classes)
+- Responsividade e boas práticas de UI
+
+---
+
+## 📂 Estrutura do Projeto
+
+```bash
+projeto-fireworks-night/
+├── index.html
+├── Src / css / js
+├── README.md
